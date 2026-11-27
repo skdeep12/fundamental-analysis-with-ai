@@ -2,6 +2,7 @@
 
 ## Evidence entry template (copy for each source excerpt/table)
 ### E-____ — [title]
+- Source ID (SRC-____, from ../sources/index.md):
 - Originating author/issuer/speaker and role:
 - Publisher/channel:
 - Public URL or supplied local path:
@@ -9,7 +10,7 @@
 - Disclosure date:
 - Ingested date:
 - Scope and period:
-- Relevant short excerpt or faithful data transcription:
+- Relevant minimal permitted excerpt or faithful data transcription (never full original text):
 - Independence / limitations / revision links:
 
 ## Claim entry template

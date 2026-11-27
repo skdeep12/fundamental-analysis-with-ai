@@ -1,0 +1,19 @@
+# Source archives and extracted text are local-only; retain source manifests.
+research/**/sources/*
+!research/**/sources/index.md
+
+# Defense in depth for original/extracted documents outside the source directory.
+research/**/*.pdf
+research/**/*.PDF
+research/**/*.html
+research/**/*.htm
+research/**/*.txt
+research/**/*.docx
+research/**/*.xlsx
+research/**/*.zip
+research/**/.cache/
+
+# Local configuration and credentials.
+.env
+.env.*
+!.env.example

@@ -43,4 +43,4 @@ Unknown until researched.
 Link H-IDs; distinguish accounting identities from causal explanations.
 
 ## Current uncertainties and contradictions
-Link research-state.md and relevant claims.
+Link ../research-state.md and relevant claims.

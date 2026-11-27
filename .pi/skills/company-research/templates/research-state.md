@@ -5,6 +5,9 @@
 - Last run and status: not started / partial / complete for stated scope
 - Scope and budget:
 - Last assessment path / stale since:
+- Source index: sources/index.md
+- Local source availability / missing or changed originals:
+- Reprocessing scope, gaps and last run (if applicable):
 
 ## Coverage
 | Channel/source | Interval or documents actually checked | Latest verified coverage date | Gaps / access limitations |
